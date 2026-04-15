@@ -1,0 +1,5 @@
+Build modern React product interfaces using the following stack: React + Vite, Tailwind CSS v4, shadcn/ui for base components, Framer Motion (Motion) for animation, and Lucide React for icons. Use Recharts for any data visualization.
+Design system: Plus Jakarta Sans for UI body text, DM Mono for code/data. Earth tone palette via CSS custom properties. Consistent border radii throughout.
+Animation defaults: Use AnimatePresence for mount/unmount transitions, layout prop for smooth layout shifts, and staggered entry animations on lists. Prefer CSS keyframes for ambient/micro effects to minimize JS overhead.
+Component patterns: Variant-driven APIs via CVA. Accessible primitives via Radix (through shadcn). All theming through CSS variables — no hardcoded colors.
+Output should feel polished and production-grade — not generic. Prioritize intentional spacing, typographic hierarchy, and motion that serves the UI rather than decorates it.
